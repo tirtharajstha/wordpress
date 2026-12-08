@@ -72,6 +72,36 @@ sudo apt update && sudo apt install apache2 -y
 
 Open the default web root file in Vim using `sudo vim /var/www/html/index.html`, replace the HTML with your custom **Hello, World!** markup, and save and exit with `:wq!`.
 
+```bash
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AWS EC2 Practice Lab</title>
+
+    <style>
+        body {
+            margin: 0; height: 100vh; display: grid; place-items: center;
+            background: #fdf6f0; font-family: Georgia, serif; color: #3d2c2e;
+        }
+        .card {
+            text-align: center; padding: 2rem 3rem;
+            background: #fff; border-radius: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        }
+        h1 { font-size: 2.8rem; font-weight: normal; margin: 0 0 0.5rem; }
+
+        p { font-family: system-ui, sans-serif; color: #7a6366; margin: 0; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Hello, World!</h1>
+        <p>This is my first practice lab in AWS EC2</p>
+    </div>
+</body>
+</html>
+
+```
 ![Open index.html in vim](images/ec2-step-13.jpg)
 *Figure 13: Opening /var/www/html/index.html in Vim.*
 
