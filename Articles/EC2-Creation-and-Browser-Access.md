@@ -89,7 +89,6 @@ Open the default web root file in Vim using `sudo vim /var/www/html/index.html`,
             background: #fff; border-radius: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
         }
         h1 { font-size: 2.8rem; font-weight: normal; margin: 0 0 0.5rem; }
-
         p { font-family: system-ui, sans-serif; color: #7a6366; margin: 0; font-size: 1.1rem; }
     </style>
 </head>
