@@ -1,4 +1,4 @@
-# Machine Create in EC2 & Bro Access Remotly
+# Machine Create in EC2 & Browser Access Remotly
 
 This tutorial is converted from the supplied WordPress export. The original screenshots are included in the `images/` folder and linked below.
 
